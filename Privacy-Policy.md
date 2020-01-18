@@ -1,0 +1,3 @@
+The telegram bot will store your budgets and accounts **names ** at database. You can always delete all your stored information by /removemyinfo bot's command.
+There is guarantee that the data obtained through the YNAB API will not unknowingly be passed to any third-party.
+The application will not directly request, handle or store any financial account credentials other than an access token obtained directly from a financial institution using OAuth.
