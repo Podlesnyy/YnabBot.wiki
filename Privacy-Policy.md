@@ -10,3 +10,6 @@ You can choose to remove the account link at any time and for any reason. Access
 
 ### Third-Party Sharing
 We will not distribute your personal information to outside parties without your consent. We guarantees that the data obtained through the YNAB API will not knowingly be passed to any third-party
+
+### Attribution & Intellectual Property
+This YNAB integration is NOT sponsored, endorsed, or supported by YNAB
